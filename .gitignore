@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.DS_Store
+# Korg's own documents are NOT redistributed. Fetch them locally with:  python3 tools/fetch_docs.py
+docs/korg/
+docs/*.pdf
+docs/*.zip
+docs/*.txt
+docs/X50_microX_MIDIimp/
+docs/__MACOSX/
+# intermediate spec artefacts derived from Korg text (generated into src/generated/ instead)
+data/spec.json
+data/spec.norm.json
+captures/private/
+
+# internal working notes (contain lab-specific details)
+PLAN.md
+# build output / caches
+__pycache__/
+.build/
+macos/dist/
+macos/*/.build/
+data/
