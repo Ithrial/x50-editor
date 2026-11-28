@@ -104,6 +104,12 @@ tools/           spec generators, hardware test scripts, dev utilities
 test/            TypeScript tests and golden vectors
 ```
 
+## Credits
+
+Designed and tested on real hardware by Sean (the X50's owner and the person who decided what this had to do).
+Written with Claude (Anthropic), working as the Gandalf agent in Hermes: spec generator, Swift/TypeScript cores,
+the app, and the hardware verification tooling.
+
 ## License
 
 MIT — see [LICENSE](LICENSE). The licence covers this project's code. Korg's documents and trademarks remain Korg's.
