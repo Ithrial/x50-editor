@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/hero.png" alt="AI-generated art: a glowing synthesizer floating in neon cyberspace" width="100%"></p>
+
 # X50 Editor
 
 A native, 64-bit macOS editor for the **Korg X50** (and, in principle, the microX). Korg's own editor is a 32-bit
@@ -105,3 +107,13 @@ test/            TypeScript tests and golden vectors
 ## License
 
 MIT — see [LICENSE](LICENSE). The licence covers this project's code. Korg's documents and trademarks remain Korg's.
+
+## Artwork
+
+The images in this README are AI-generated (Qwen-Image via ComfyUI) and are decoration only, not photos or
+screenshots of the app or of any Korg product. Yes, they are deliberately over the top.
+
+<p align="center">
+  <img src="docs/images/controls.png" alt="AI-generated art: cyberpunk synth control panel" width="49%">
+  <img src="docs/images/wizard.png" alt="AI-generated art: robot wizard playing a keyboard on a floating island" width="49%">
+</p>
